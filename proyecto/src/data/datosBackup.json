@@ -1,0 +1,31 @@
+{
+    "vehiculos": [
+        {
+            "matricula": "1234ABC",
+            "marca": "Seat",
+            "modelo": "León",
+            "anio": 2018,
+            "kilometraje": 87500,
+            "color": "Gris",
+            "id": "1"
+        },
+        {
+            "id": "2",
+            "matricula": "5678DEF",
+            "marca": "Renault",
+            "modelo": "Clio",
+            "anio": 2020,
+            "color": "Blanco",
+            "kilometraje": 45200
+        },
+        {
+            "id": "3",
+            "matricula": "9012GHI",
+            "marca": "Ford",
+            "modelo": "Focus",
+            "anio": 2015,
+            "color": "Azul",
+            "kilometraje": 132000
+        }
+    ]
+}
